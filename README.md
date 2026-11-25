@@ -83,10 +83,11 @@ Building secure, scalable cloud platforms and AI-powered automation across **Azu
 
 ## ✍️ Latest blog posts
 
-<!-- BLOG-POST-LIST:START -->- [AKS Deployment Safeguards: a hands-on lab from Warn to Enforce](https://nonsotech.dev/blog/aks-deployment-safeguards-lab/)
-- [Leaving ingress-nginx on AKS: a GitOps migration to Gateway API on Application Gateway for Containers](https://nonsotech.dev/blog/ingress-nginx-to-agc-gateway-api/)
-- [Securing AKS in 2026: A Modern Security Baseline](https://nonsotech.dev/blog/securing-aks-in-2026/)
-- [Welcome to NonsoTech Insights](https://nonsotech.dev/blog/welcome/)
+<!-- BLOG-POST-LIST:START -->- [Homelab Part 1: Proxmox, Talos and Longhorn on Five Second-hand Machines](https://nonsotech.dev/blog/proxmox-talos-homelab-part-1-architecture/)
+- [Homelab Part 2: How It&#39;s Built with Terraform, Talos and GitOps](https://nonsotech.dev/blog/proxmox-talos-homelab-part-2-how-its-built/)
+- [Homelab Part 3: What Runs on It &lpar;Cloudflare Tunnel, Vault + ESO, and a Local LLM&rpar;](https://nonsotech.dev/blog/proxmox-talos-homelab-part-3-whats-running/)
+- [Homelab Part 4: What Broke, and What I Want to Improve](https://nonsotech.dev/blog/proxmox-talos-homelab-part-4-what-broke/)
+- [AKS Deployment Safeguards: a hands-on lab from Warn to Enforce](https://nonsotech.dev/blog/aks-deployment-safeguards-lab/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [Read more on NonsoTech Insights](https://nonsoudechukwu.github.io/blog)
