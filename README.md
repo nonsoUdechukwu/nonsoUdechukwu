@@ -83,11 +83,11 @@ Building secure, scalable cloud platforms and AI-powered automation across **Azu
 
 ## ✍️ Latest blog posts
 
-<!-- BLOG-POST-LIST:START -->- [AKS App Routing with Gateway API: DNS, TLS and certificate rotation](https://nonsotech.dev/blog/aks-app-routing-gateway-api-lab/)
+<!-- BLOG-POST-LIST:START -->- [Building with Microsoft Foundry: an eight-week hands-on workshop](https://nonsotech.dev/blog/microsoft-foundry-workshop/)
+- [AKS App Routing with Gateway API: DNS, TLS and certificate rotation](https://nonsotech.dev/blog/aks-app-routing-gateway-api-lab/)
 - [Homelab Part 1: Proxmox, Talos and Longhorn on Five Second-hand Machines](https://nonsotech.dev/blog/proxmox-talos-homelab-part-1-architecture/)
 - [Homelab Part 2: How It&#39;s Built with Terraform, Talos and GitOps](https://nonsotech.dev/blog/proxmox-talos-homelab-part-2-how-its-built/)
 - [Homelab Part 3: What Runs on It &lpar;Cloudflare Tunnel, Vault + ESO, and a Local LLM&rpar;](https://nonsotech.dev/blog/proxmox-talos-homelab-part-3-whats-running/)
-- [Homelab Part 4: What Broke, and What I Want to Improve](https://nonsotech.dev/blog/proxmox-talos-homelab-part-4-what-broke/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [Read more on NonsoTech Insights](https://nonsoudechukwu.github.io/blog)
